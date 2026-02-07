@@ -1,0 +1,82 @@
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Para Mi Princesa</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-color: #f0f0f0;
+            color: #fff;
+            background-image: url('Img/corazones.jfif');
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .container {
+            background-color: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .question {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        .heart {
+            color: red;
+            font-size: 1.5em;
+        }
+        .attribution {
+            font-size: 1em;
+            color: #ddd;
+        }
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            color: white;
+        }
+        .button.yes {
+            background-color: green;
+        }
+        .button.no {
+            background-color: red;
+        }
+        a {
+            color: #ddd;
+            text-decoration: none;
+        }
+
+        img {
+            width: 300px;
+            height: 300px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="question">Will you be my valetines ?<span class="heart">❤️</span></div>
+        <img src="Img/one.jpg" alt="you">
+        <div class="buttons">
+            <button class="button yes"onclick="window.location.href='Page4.html'">Si</button>
+            <button class="button no" onclick="window.location.href='Page2.html'">No</button>
+        </div>
+    </div>
+</body>
+</html>
